@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<section class="appointment">
+
+    <h2>Patient Login</h2>
+
+    <form id="loginForm">
+
+        <label>Email Address</label>
+        <input type="email" id="loginEmail"
+               placeholder="Enter email" required>
+
+        <label>Password</label>
+        <input type="password" id="loginPassword"
+               placeholder="Enter password" required>
+
+        <button type="submit">Login</button>
+
+        <p>New patient?
+            <a href="register.html">Register Here</a>
+                </p>
+
+    </form>
+
+    <button id="loginLogoutButton" type="button" onclick="logout()" hidden>Logout</button>
+
+</section>
+
+<script src="auth.js"></script>
+
+</body>
+</html>
